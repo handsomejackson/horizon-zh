@@ -122,7 +122,7 @@ Horizon 2.0 的卖点是可以复制一个配置文件夹再改。我复制了 `
 
 ## 9. 免费版与完整版
 
-免费版仓库：https://github.com/handsomejackson/horizon-zh
+免费版仓库：https://github.com/handsomejackson/horizon-zh（commit ca28187 / ca28187045d33ff8efcefcf5f63c84d1b46580b4）
 
 完整版（本文 + A4 PDF + 实测日志）发在知识星球「开源抢先站」。星球原文与 PDF 主题链接：【待发布】。
 
